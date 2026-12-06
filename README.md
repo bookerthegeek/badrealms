@@ -27,4 +27,4 @@ Use Java 25 and run:
 
 ## License
 
-Bad Realms is licensed under WTFPL Version 2. The NeoForge template files retain their original MIT license; see `TEMPLATE_LICENSE.txt`.
+Bad Realms is licensed under WTFPL Version 2. See `LICENSE`.
