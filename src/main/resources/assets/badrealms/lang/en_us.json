@@ -1,0 +1,12 @@
+{
+    "badrealms.configuration.disableChatSigning":  "Disable Chat Signing",
+    "badrealms.signing.prompt.message":  "Allow signed chat on %s? This choice will be saved for this server.",
+    "badrealms.server.demanded":  "Bad Realms blocked this server because it does not advertise No Chat Reports support.",
+    "badrealms.signing.prompt.deny":  "Keep unsigned",
+    "badrealms.multiplayer.signing":  "Signing: %s",
+    "badrealms.signing.prompt.allow":  "Allow signing",
+    "badrealms.signing.prompt.title":  "This server requires signed chat",
+    "badrealms.server.noAdvertisement":  "No No Chat Reports advertisement Â· Signing: %s",
+    "badrealms.server.advertises":  "Server advertises No Chat Reports Â· Signing: %s",
+    "badrealms.multiplayer.toggle":  "Show server safety icon: %s"
+}

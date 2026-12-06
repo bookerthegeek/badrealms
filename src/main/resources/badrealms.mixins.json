@@ -1,0 +1,38 @@
+{
+    "required":  true,
+    "minVersion":  "0.8",
+    "package":  "com.bookerthegeek.badrealms.mixin",
+    "compatibilityLevel":  "JAVA_25",
+    "client":  [
+                   "RequestMixin",
+                   "RealmsAvailabilityMixin",
+                   "RealmsClientMixin",
+                   "DataFetcherTaskMixin",
+                   "TitleScreenMixin",
+                   "FileUploadMixin",
+                   "FileDownloadMixin",
+                   "PingMixin",
+                   "TitleScreenLayoutMixin",
+                   "ByteBufCodecsMixin",
+                   "ClientboundStatusResponsePacketMixin",
+                   "ServerDataMixin",
+                   "ServerStatusPingerListenerMixin",
+                   "ClientPacketListenerMixin",
+                   "ClientPacketListenerWarningMixin",
+                   "MinecraftTelemetryMixin",
+                   "JoinMultiplayerScreenMixin",
+                   "OnlineServerEntryMixin",
+                   "PlayerEntryMixin",
+                   "ChatTrustLevelMixin",
+                   "ChatScreenSafetyMixin",
+                   "OptionsScreenMixin",
+                   "OnlineOptionsScreenMixin",
+                   "GuiMessageTagMixin",
+                   "ChatListenerMixin",
+                   "ScreenAccessorMixin",
+                   "AbstractSelectionEntryMixin"
+               ],
+    "injectors":  {
+                      "defaultRequire":  1
+                  }
+}
