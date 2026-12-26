@@ -14,5 +14,5 @@ out/
 .vscode/
 Thumbs.db
 desktop.ini
-com/
-net/
+/com/
+/net/

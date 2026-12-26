@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Cuir à comas soidhnigeadh Chat"
+  "badrealms.signing.prompt.deny": "Cuir à comas soidhnigeadh Chat",
+  "badrealms.multiplayer.signing": "Ainm-sgrìobhte: %s"
 }

@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Чатка кол коюуну өчүрүү"
+  "badrealms.signing.prompt.deny": "Чатка кол коюуну өчүрүү",
+  "badrealms.multiplayer.signing": "Кол тамга: %s"
 }

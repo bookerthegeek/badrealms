@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Huwag paganahin ang Pag-sign sa Chat"
+  "badrealms.signing.prompt.deny": "Huwag paganahin ang Pag-sign sa Chat",
+  "badrealms.multiplayer.signing": "Lagda: %s"
 }

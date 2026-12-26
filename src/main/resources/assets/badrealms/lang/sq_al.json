@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Çaktivizo nënshkrimin e bisedës"
+  "badrealms.signing.prompt.deny": "Çaktivizo nënshkrimin e bisedës",
+  "badrealms.multiplayer.signing": "Nënshkrimi: %s"
 }

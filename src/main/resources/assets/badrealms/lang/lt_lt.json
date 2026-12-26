@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Išjungti pokalbių pasirašymą"
+  "badrealms.signing.prompt.deny": "Išjungti pokalbių pasirašymą",
+  "badrealms.multiplayer.signing": "Parašas: %s"
 }

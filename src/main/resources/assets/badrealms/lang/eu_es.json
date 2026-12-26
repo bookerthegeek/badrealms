@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Desgaitu txataren sinadura"
+  "badrealms.signing.prompt.deny": "Desgaitu txataren sinadura",
+  "badrealms.multiplayer.signing": "Sinadura: %s"
 }

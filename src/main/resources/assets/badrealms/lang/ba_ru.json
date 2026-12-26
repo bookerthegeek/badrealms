@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Чатта ҡул ҡуйыуҙы өҙөү"
+  "badrealms.signing.prompt.deny": "Чатта ҡул ҡуйыуҙы өҙөү",
+  "badrealms.multiplayer.signing": "Ҡултамға: %s"
 }

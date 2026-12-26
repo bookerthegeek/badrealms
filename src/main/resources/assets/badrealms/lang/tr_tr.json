@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Sohbet İmzalamayı Devre Dışı Bırak"
+  "badrealms.signing.prompt.deny": "Sohbet İmzalamayı Devre Dışı Bırak",
+  "badrealms.multiplayer.signing": "İmza: %s"
 }

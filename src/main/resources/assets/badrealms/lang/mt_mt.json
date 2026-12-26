@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Itfi Chat Signing"
+  "badrealms.signing.prompt.deny": "Itfi Chat Signing",
+  "badrealms.multiplayer.signing": "Firma: %s"
 }

@@ -23,6 +23,8 @@ sourceSets.main.resources {
     srcDir('src/generated/resources')
 
     // Exclude common development only resources from finalized outputs
+    exclude("logo.jpg")
+    exclude("assets/badrealms/textures/gui/server_safe.png", "assets/badrealms/textures/gui/server_unsafe.png")
     exclude("**/*.bbmodel") // BlockBench project files
     exclude("src/generated/**/.cache") // datagen cache files
 }
@@ -170,11 +172,7 @@ publishing {
             from components.java
         }
     }
-    tasks.named('processResources', ProcessResources).configure {
-    from('LICENSE')
-}
-
-repositories {
+    repositories {
         maven {
             url "file://${project.projectDir}/repo"
         }
@@ -192,3 +190,21 @@ idea {
         downloadJavadoc = true
     }
 }
+
+// Use the game's existing Gson dependency and run checks against the packaged mod.
+sourceSets {
+    verification {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += compileClasspath
+    }
+}
+
+def modJar = tasks.named('jar', Jar).flatMap { it.archiveFile }
+tasks.register('verifyBadRealms', JavaExec) {
+    dependsOn tasks.named('jar'), tasks.named('verificationClasses')
+    inputs.file(modJar)
+    classpath = sourceSets.verification.runtimeClasspath
+    mainClass = 'VerifyBadRealms'
+    args modJar.get().asFile.absolutePath
+}
+tasks.named('check') { dependsOn 'verifyBadRealms' }

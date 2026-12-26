@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Keela vestluse allkirjastamine"
+  "badrealms.signing.prompt.deny": "Keela vestluse allkirjastamine",
+  "badrealms.multiplayer.signing": "Allkiri: %s"
 }

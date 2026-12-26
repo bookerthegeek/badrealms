@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Diweredekaat sinañ ar flap"
+  "badrealms.signing.prompt.deny": "Diweredekaat sinañ ar flap",
+  "badrealms.multiplayer.signing": "Sinadur: %s"
 }

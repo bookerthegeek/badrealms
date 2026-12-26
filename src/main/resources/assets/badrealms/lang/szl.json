@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Wyłōnczyć podpisywanie Czatu"
+  "badrealms.signing.prompt.deny": "Wyłōnczyć podpisywanie Czatu",
+  "badrealms.multiplayer.signing": "Podpis: %s"
 }

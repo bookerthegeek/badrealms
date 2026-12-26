@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Pa Iforukọsilẹ Wiregbe ṣiṣẹ"
+  "badrealms.signing.prompt.deny": "Pa Iforukọsilẹ Wiregbe ṣiṣẹ",
+  "badrealms.multiplayer.signing": "Ìbuwọ́lù: %s"
 }

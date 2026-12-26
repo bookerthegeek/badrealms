@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "השבת חתימה בצ\u0027אט"
+  "badrealms.signing.prompt.deny": "השבת חתימה בצ'אט",
+  "badrealms.multiplayer.signing": "חתימה: %s"
 }

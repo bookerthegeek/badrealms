@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Chat-ondertekening oetsjakele"
+  "badrealms.signing.prompt.deny": "Chat-ondertekening oetsjakele",
+  "badrealms.multiplayer.signing": "Handtekening: %s"
 }

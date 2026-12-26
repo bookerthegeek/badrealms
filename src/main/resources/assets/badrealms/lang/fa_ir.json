@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "غیرفعال کردن امضای چت"
+  "badrealms.signing.prompt.deny": "غیرفعال کردن امضای چت",
+  "badrealms.multiplayer.signing": "امضا: %s"
 }

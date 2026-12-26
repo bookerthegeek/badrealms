@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "A csevegés aláírásának letiltása"
+  "badrealms.signing.prompt.deny": "A csevegés aláírásának letiltása",
+  "badrealms.multiplayer.signing": "Aláírás: %s"
 }

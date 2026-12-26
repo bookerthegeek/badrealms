@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Chatga kirishni o\u0027chirib qo\u0027ying"
+  "badrealms.signing.prompt.deny": "Chatga kirishni o'chirib qo'ying",
+  "badrealms.multiplayer.signing": "Imzo: %s"
 }

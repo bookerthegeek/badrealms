@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Απενεργοποιήστε την υπογραφή συνομιλίας"
+  "badrealms.signing.prompt.deny": "Απενεργοποιήστε την υπογραφή συνομιλίας",
+  "badrealms.multiplayer.signing": "Υπογραφή: %s"
 }

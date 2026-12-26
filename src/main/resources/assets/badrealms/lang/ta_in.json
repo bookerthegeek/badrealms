@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "அரட்டை கையொப்பத்தை முடக்கு"
+  "badrealms.signing.prompt.deny": "அரட்டை கையொப்பத்தை முடக்கு",
+  "badrealms.multiplayer.signing": "கையொப்பம்: %s"
 }

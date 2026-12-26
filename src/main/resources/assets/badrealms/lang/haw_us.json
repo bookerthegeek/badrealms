@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Hoʻopau i ke kau inoa ʻana"
+  "badrealms.signing.prompt.deny": "Hoʻopau i ke kau inoa ʻana",
+  "badrealms.multiplayer.signing": "Pūlima: %s"
 }

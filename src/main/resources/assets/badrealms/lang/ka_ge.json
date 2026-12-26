@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "გამორთეთ ჩატის ხელმოწერა"
+  "badrealms.signing.prompt.deny": "გამორთეთ ჩატის ხელმოწერა",
+  "badrealms.multiplayer.signing": "ხელმოწერა: %s"
 }

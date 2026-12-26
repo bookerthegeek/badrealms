@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Analluogi Arwyddo Sgwrs"
+  "badrealms.signing.prompt.deny": "Analluogi Arwyddo Sgwrs",
+  "badrealms.multiplayer.signing": "Llofnod: %s"
 }

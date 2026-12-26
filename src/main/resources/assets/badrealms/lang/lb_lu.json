@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Desaktivéiere Chat Ënnerschrëft"
+  "badrealms.signing.prompt.deny": "Desaktivéiere Chat Ënnerschrëft",
+  "badrealms.multiplayer.signing": "Ënnerschrëft: %s"
 }

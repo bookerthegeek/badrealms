@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "ປິດການລົງນາມໃນການສົນທະນາ"
+  "badrealms.signing.prompt.deny": "ປິດການລົງນາມໃນການສົນທະນາ",
+  "badrealms.multiplayer.signing": "ລາຍເຊັນ: %s"
 }

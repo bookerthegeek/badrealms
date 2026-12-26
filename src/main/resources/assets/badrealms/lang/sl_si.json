@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Onemogoči podpisovanje klepeta"
+  "badrealms.signing.prompt.deny": "Onemogoči podpisovanje klepeta",
+  "badrealms.multiplayer.signing": "Podpis: %s"
 }

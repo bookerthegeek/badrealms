@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Tắt tính năng ký trò chuyện"
+  "badrealms.signing.prompt.deny": "Tắt tính năng ký trò chuyện",
+  "badrealms.multiplayer.signing": "Chữ ký: %s"
 }

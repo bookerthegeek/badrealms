@@ -1,3 +1,4 @@
 {
-    "badrealms.configuration.disableChatSigning":  "Disabilita ła firma deła ciacołada"
+  "badrealms.signing.prompt.deny": "Disabilita ła firma deła ciacołada",
+  "badrealms.multiplayer.signing": "Firma: %s"
 }
